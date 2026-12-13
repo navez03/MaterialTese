@@ -1,0 +1,66 @@
+PMID- 37720327
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240930
+IS  - 2666-3899 (Electronic)
+IS  - 2666-3899 (Linking)
+VI  - 4
+IP  - 9
+DP  - 2023 Sep 8
+TI  - Leakage and the reproducibility crisis in machine-learning-based science.
+PG  - 100804
+LID - 10.1016/j.patter.2023.100804 [doi]
+LID - 100804
+AB  - Machine-learning (ML) methods have gained prominence in the quantitative 
+      sciences. However, there are many known methodological pitfalls, including data 
+      leakage, in ML-based science. We systematically investigate reproducibility 
+      issues in ML-based science. Through a survey of literature in fields that 
+      have adopted ML methods, we find 17 fields where leakage has been found, 
+      collectively affecting 294 papers and, in some cases, leading to wildly 
+      overoptimistic conclusions. Based on our survey, we introduce a detailed taxonomy 
+      of eight types of leakage, ranging from textbook errors to open research 
+      problems. We propose that researchers test for each type of leakage by filling 
+      out model info sheets, which we introduce. Finally, we conduct a reproducibility 
+      study of civil war prediction, where complex ML models are believed to vastly 
+      outperform traditional statistical models such as logistic regression (LR). When 
+      the errors are corrected, complex ML models do not perform substantively better 
+      than decades-old LR models.
+CI  - © 2023 The Author(s).
+FAU - Kapoor, Sayash
+AU  - Kapoor S
+AD  - Department of Computer Science and Center for Information Technology Policy, 
+      Princeton University, Princeton, NJ 08540, USA.
+FAU - Narayanan, Arvind
+AU  - Narayanan A
+AD  - Department of Computer Science and Center for Information Technology Policy, 
+      Princeton University, Princeton, NJ 08540, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20230804
+PL  - United States
+TA  - Patterns (N Y)
+JT  - Patterns (New York, N.Y.)
+JID - 101767765
+PMC - PMC10499856
+OTO - NOTNLM
+OT  - leakage
+OT  - machine learning
+OT  - reproducibility
+COIS- The authors declare no competing interests.
+EDAT- 2023/09/18 06:42
+MHDA- 2023/09/18 06:43
+PMCR- 2023/08/04
+CRDT- 2023/09/18 04:38
+PHST- 2023/03/03 00:00 [received]
+PHST- 2023/05/18 00:00 [revised]
+PHST- 2023/07/05 00:00 [accepted]
+PHST- 2023/09/18 06:43 [medline]
+PHST- 2023/09/18 06:42 [pubmed]
+PHST- 2023/09/18 04:38 [entrez]
+PHST- 2023/08/04 00:00 [pmc-release]
+AID - S2666-3899(23)00159-9 [pii]
+AID - 100804 [pii]
+AID - 10.1016/j.patter.2023.100804 [doi]
+PST - epublish
+SO  - Patterns (N Y). 2023 Aug 4;4(9):100804. doi: 10.1016/j.patter.2023.100804. 
+      eCollection 2023 Sep 8.
