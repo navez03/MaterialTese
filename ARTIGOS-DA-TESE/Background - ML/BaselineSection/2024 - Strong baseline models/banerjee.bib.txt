@@ -1,0 +1,9 @@
+@misc{wolfrath2024strongerbaselinemodels,
+      title={Stronger Baseline Models -- A Key Requirement for Aligning Machine Learning Research with Clinical Utility}, 
+      author={Nathan Wolfrath and Joel Wolfrath and Hengrui Hu and Anjishnu Banerjee and Anai N. Kothari},
+      year={2024},
+      eprint={2409.12116},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2409.12116}, 
+}
